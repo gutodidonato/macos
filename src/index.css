@@ -23,6 +23,9 @@ body {
   .flex-center {
     @apply flex items-center justify-center;
   }
+  .font-georama {
+    font-family: var(--font-georama);
+  }
 
   .col-center {
     @apply flex flex-col items-center justify-center;
